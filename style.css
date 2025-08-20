@@ -1,0 +1,141 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    overflow-x: hidden;
+    /* background-color: #dcdeed; */
+}
+
+/* .dm-sans-<uniquifier> {
+  font-family: "DM Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+} */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 50px 100px 200px 100px;
+    /* margin-bottom: 200px; */
+    height: 20px;
+    /* background-color: #f7f8ff; */
+}
+
+.navbar button {
+    padding: 10px 10px;
+    background-color: navy;
+    color: white;
+    border: none;
+}
+.logo {
+    width: 165px;
+    height: 27px;
+}
+ul {
+    display: inline-flex;
+    justify-content: center;
+    gap: 50px;
+}
+.hero-section {
+    display: inline-flex;
+    justify-content: space-between;
+    /* align-items: center; */
+    padding: 0px 100px;
+    /* background-color: #eeeff8; */
+}
+.first-section h1 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 50px;
+    font-weight: 100;
+    color: #1c1642;
+}
+.first-section h2 {
+    font-family: "DM Sans", sans-serif;
+    font-size: 55px;
+    font-weight: 600;
+    color: #1c1642;
+    margin-bottom: 20px;
+}
+.first-section p {
+    font-family: "Times", sans-serif;
+    font-size: 20px;
+    font-weight: 100;
+    color: #1c1642;
+    margin-bottom: 20px;
+    text-align: start;
+    font-stretch: 100%;
+}
+
+
+.first-section span {
+    padding: 5px 5px;
+    background-color: #d0d8fd;
+    color: black;
+    font-family: "DM Sans", sans-serif;
+    font-weight: 10px;
+    margin-bottom: 30px;
+}
+
+.second-section {
+    width: 500px;
+}
+
+.button {
+    font-family: "DM Sans", sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    margin-top: 30px;
+}
+
+.button :nth-child(1) {
+    color: #1c1642;
+    background-color: #d0d8fd;
+    border: none;
+    padding: 15px 15px;
+   border-radius: 4px;
+   margin-right: 20px;
+}
+
+.button :nth-child(2) {
+    background-color: #1c1642;
+    color: white;
+    border: none;
+    padding: 15px 15px;
+   border-radius: 4px;
+}
+
+.Rome {
+    margin-top: 80px;
+    text-align: center;
+    font-family: "DM Sans", sans-serif;
+    color: #1c1642;
+}
+
+.Rome h2 {
+    font-size: 50px;
+    font-weight: 100;
+    margin-bottom: 30px;
+}
+
+.Rome p {
+    font-size: 15px;
+    font-weight: 1;
+    margin-bottom: 20px;
+}
+.Learn-more {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+a {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #1c1642;
+}
+
